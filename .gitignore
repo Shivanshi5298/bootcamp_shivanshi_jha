@@ -1,0 +1,18 @@
+# Local class materials - never pushed
+class_materials/
+*.zip
+course_git-repository-structure.pdf
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
